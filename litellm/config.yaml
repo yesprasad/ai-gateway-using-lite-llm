@@ -1,0 +1,5 @@
+model_list: #this has the registered models list
+  - model_name: "regulated-model" # the alias to used by app
+    litellm_params: #the routing details
+      model: "ollama_chat/qwen2.5:7b" #what model to call. if i want a diff model, i just replace this and api_base
+      api_base: "http://localhost:11434" # where the model exists
